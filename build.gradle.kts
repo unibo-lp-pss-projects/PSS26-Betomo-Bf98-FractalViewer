@@ -1,5 +1,4 @@
 import com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar
-
 plugins {
     // Apply the java plugin to add support for Java
     java
@@ -15,7 +14,12 @@ plugins {
      */
     id("com.gradleup.shadow") version "9.6.1"
     id("org.danilopianini.gradle-java-qa") version "1.198.0"
+
+    id("org.danilopianini.unibo-oop-gradle-plugin") version "2.0.47"
 }
+
+java { toolchain { languageVersion.set(JavaLanguageVersion.of(25)) } }
+
 
 repositories {
     mavenCentral()
