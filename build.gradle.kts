@@ -77,7 +77,6 @@ tasks.named<Javadoc>("javadoc") {
         encoding = "UTF-8"
         docEncoding = "UTF-8"
         charSet = "UTF-8"
-
         addBooleanOption("Xdoclint:all,-missing", true)
     }
 }
@@ -86,8 +85,4 @@ tasks.named<ShadowJar>("shadowJar") {
 	archiveBaseName.set("FractalViewer")
 	archiveVersion.set("")
 	archiveClassifier.set("all")
-}
-
-tasks.withType<com.github.spotbugs.snom.SpotBugsTask>().configureEach {
-    enabled = false
 }
